@@ -1,0 +1,146 @@
+{
+  "format_version": 1,
+  "version": 3,
+  "fields": {
+    "my_tune": {
+      "type": "string",
+      "label": "My tune",
+      "description": "Notes like G4/8 C5/4 Eb5/8 D5/2: letter, octave, /value. Octave and value stay until changed. - is a rest. 3/4 first for three beats.",
+      "default": "",
+      "max_length": 255
+    },
+    "my_tune_2": {
+      "type": "string",
+      "label": "My tune, continued",
+      "description": "More of the same tune, when the first field is full.",
+      "default": "",
+      "max_length": 255
+    },
+    "clef": {
+      "type": "enum",
+      "label": "Cards: clef",
+      "description": "For the note cards. Treble for violin, flute, guitar and the right hand; bass for cello, bass and the left hand; alto for viola. Tunes are always in the treble clef.",
+      "default": "treble",
+      "options": [
+        {
+          "value": "treble",
+          "label": "Treble"
+        },
+        {
+          "value": "bass",
+          "label": "Bass"
+        },
+        {
+          "value": "alto",
+          "label": "Alto (viola)"
+        },
+        {
+          "value": "piano",
+          "label": "Treble and bass in turn (piano)"
+        }
+      ]
+    },
+    "range": {
+      "type": "enum",
+      "label": "Cards: notes",
+      "description": "Which places on the staff the note cards ask.",
+      "default": "ledger",
+      "options": [
+        {
+          "value": "ledger",
+          "label": "Staff and one ledger line each side"
+        },
+        {
+          "value": "staff",
+          "label": "No ledger lines"
+        },
+        {
+          "value": "lines",
+          "label": "The five lines only"
+        },
+        {
+          "value": "spaces",
+          "label": "The four spaces only"
+        }
+      ]
+    },
+    "accidentals": {
+      "type": "enum",
+      "label": "Cards: sharps and flats",
+      "description": "With them on, one card in three has a sharp or a flat.",
+      "default": "none",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "sharps",
+          "label": "Sharps"
+        },
+        {
+          "value": "flats",
+          "label": "Flats"
+        },
+        {
+          "value": "both",
+          "label": "Sharps and flats"
+        }
+      ]
+    },
+    "names": {
+      "type": "enum",
+      "label": "Note names",
+      "description": "How a note's name is written: a card's answer, and the note you just played in a tune (back display).",
+      "default": "letters",
+      "options": [
+        {
+          "value": "letters",
+          "label": "C D E F G A B"
+        },
+        {
+          "value": "solfege",
+          "label": "Do Re Mi Fa Sol La Si"
+        }
+      ]
+    },
+    "tone": {
+      "type": "enum",
+      "label": "Note tone",
+      "description": "The bar plays the note: with a card's answer (tunes are silent). Choose your instrument's transposition, or turn the tone off.",
+      "default": "concert",
+      "options": [
+        {
+          "value": "concert",
+          "label": "As written (piano, violin, flute)"
+        },
+        {
+          "value": "octave_down",
+          "label": "Octave lower (guitar, bass)"
+        },
+        {
+          "value": "bb",
+          "label": "B-flat instrument (clarinet, trumpet)"
+        },
+        {
+          "value": "eb",
+          "label": "E-flat instrument (alto sax)"
+        },
+        {
+          "value": "f",
+          "label": "F instrument (horn)"
+        },
+        {
+          "value": "off",
+          "label": "Off"
+        }
+      ]
+    },
+    "sound": {
+      "type": "boolean",
+      "label": "Button sounds",
+      "description": "The note cards: start, stop, the wheel and missed. Tunes are silent.",
+      "default": true
+    }
+  }
+}
