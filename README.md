@@ -2,14 +2,16 @@
 
 A sight-reading trainer for BUSY Bar. The front display is a little treble staff: read a tune off it bar by bar and play it on your piano, guitar or any instrument, at your own pace or at a tempo. Hold Start for the second mode, flash cards of single notes.
 
-<img src="screenshots/front-1@8x.png" width="576" alt="Prima Vista, a tune on the front display">
-<img src="screenshots/front-2@8x.png" width="576" alt="Prima Vista, practice: the note to play is amber">
-<img src="screenshots/front-4@8x.png" width="576" alt="Prima Vista, at a tempo: the runner under the staff">
-<img src="screenshots/front-6@8x.png" width="576" alt="Prima Vista, a note card">
-<img src="screenshots/back-1@4x.png" width="640" alt="Prima Vista, the back display on the tune screen">
-<img src="screenshots/back-2@4x.png" width="640" alt="Prima Vista, the back display in practice">
-<img src="screenshots/back-4@4x.png" width="640" alt="Prima Vista, the back display at a tempo">
-<img src="screenshots/back-6@4x.png" width="640" alt="Prima Vista, the back display with a note card">
+<img src="screenshots/front-1@8x.png" width="576" alt="Prima Vista on a BUSY Bar: Canon in D at 50 BPM, the runner under the staff">
+<img src="screenshots/front-2@8x.png" width="576" alt="Prima Vista on a BUSY Bar: the next page at 75 BPM">
+<img src="screenshots/front-3@8x.png" width="576" alt="Prima Vista on a BUSY Bar: the tune screen">
+<img src="screenshots/front-4@8x.png" width="576" alt="Prima Vista on a BUSY Bar: the tune screen after playing it">
+<img src="screenshots/front-5@8x.png" width="576" alt="Prima Vista on a BUSY Bar: a note card: C, again">
+<img src="screenshots/back-1@4x.png" width="480" alt="Prima Vista on a BUSY Bar, the back display: playing, bar 1 of 4">
+<img src="screenshots/back-2@4x.png" width="480" alt="Prima Vista on a BUSY Bar, the back display: playing, bar 2 of 4">
+<img src="screenshots/back-3@4x.png" width="480" alt="Prima Vista on a BUSY Bar, the back display: the tune and the keys">
+<img src="screenshots/back-4@4x.png" width="480" alt="Prima Vista on a BUSY Bar, the back display: played once, best tempo 75">
+<img src="screenshots/back-5@4x.png" width="480" alt="Prima Vista on a BUSY Bar, the back display: the card: C5, missed">
 
 ## Tunes (the main mode)
 
